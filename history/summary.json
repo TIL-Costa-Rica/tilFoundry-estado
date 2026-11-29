@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev-foundry.tilcr.cloud.ico",
     "slug": "servicio-desarrollo",
     "status": "down",
-    "uptime": "99.33%",
-    "uptimeDay": "95.12%",
-    "uptimeWeek": "99.30%",
-    "uptimeMonth": "99.33%",
-    "uptimeYear": "99.33%",
+    "uptime": "87.70%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.53%",
+    "uptimeMonth": "87.70%",
+    "uptimeYear": "87.70%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 70
+      "2026-11-29": 296,
+      "2026-11-28": 1162
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev-foundry.tilcr.cloud.ico",
     "slug": "pagina-de-estado-desarrollo",
     "status": "down",
-    "uptime": "99.33%",
-    "uptimeDay": "95.14%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.33%",
-    "uptimeYear": "99.33%",
+    "uptime": "87.70%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.54%",
+    "uptimeMonth": "87.70%",
+    "uptimeYear": "87.70%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 70
+      "2026-11-29": 296,
+      "2026-11-28": 1161
     }
   },
   {
